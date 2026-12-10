@@ -1,1 +1,1 @@
-This is my first project. I had a good time creating
+This is my first project. I had a good time creating this website in collaboration with Uday and Aniket. This website shows how to save notes for us to study, we can write notes and sort them into 4 categories. It also has a Dark Mode, which helps user to use this website even at night
